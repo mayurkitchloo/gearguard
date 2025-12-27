@@ -1,0 +1,207 @@
+.kanban-board {
+  padding: 0;
+  height: calc(100vh - 120px);
+  overflow-x: auto;
+}
+
+.error-banner {
+  background-color: #fee;
+  color: #c33;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 6px;
+  border: 1px solid #fcc;
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 400px;
+  font-size: 1.2rem;
+  color: #7f8c8d;
+}
+
+.kanban-columns {
+  display: flex;
+  gap: 1.5rem;
+  min-width: fit-content;
+  padding-bottom: 1rem;
+  height: 100%;
+}
+
+.kanban-column {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  min-width: 300px;
+  max-width: 300px;
+  height: fit-content;
+  max-height: calc(100vh - 150px);
+}
+
+.column-header {
+  padding: 1rem;
+  border-top: 4px solid;
+  border-radius: 8px 8px 0 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f8f9fa;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.column-header h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.badge {
+  background-color: #e9ecef;
+  color: #495057;
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.column-content {
+  padding: 1rem;
+  flex: 1;
+  overflow-y: auto;
+  min-height: 200px;
+  transition: background-color 0.2s;
+}
+
+.column-content.dragging-over {
+  background-color: #f0f8ff;
+}
+
+.request-card {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  cursor: grab;
+  transition: all 0.2s;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.request-card:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+.request-card.dragging {
+  opacity: 0.5;
+  transform: rotate(5deg);
+}
+
+.request-card.overdue {
+  border-left: 4px solid #e74c3c;
+  background-color: #fff5f5;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.request-type {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  background-color: #e3f2fd;
+  color: #1976d2;
+  text-transform: uppercase;
+}
+
+.request-type.PREVENTIVE {
+  background-color: #f3e5f5;
+  color: #7b1fa2;
+}
+
+.overdue-badge {
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  background-color: #e74c3c;
+  color: white;
+}
+
+.request-subject {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #2c3e50;
+  margin: 0 0 0.75rem 0;
+  line-height: 1.4;
+}
+
+.card-info {
+  margin-bottom: 0.75rem;
+  font-size: 0.875rem;
+  color: #555;
+}
+
+.info-item {
+  margin-bottom: 0.5rem;
+}
+
+.info-item strong {
+  color: #2c3e50;
+}
+
+.card-footer {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid #e0e0e0;
+}
+
+.technician-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.technician-name {
+  font-size: 0.875rem;
+  color: #555;
+}
+
+.unassigned {
+  font-size: 0.875rem;
+  color: #999;
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .kanban-columns {
+    flex-direction: column;
+  }
+
+  .kanban-column {
+    min-width: 100%;
+    max-width: 100%;
+  }
+}
+

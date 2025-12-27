@@ -1,0 +1,228 @@
+.calendar-view {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.calendar-header h2 {
+  margin: 0;
+  color: #2c3e50;
+}
+
+.calendar-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 2rem;
+}
+
+.calendar-wrapper {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+}
+
+.maintenance-calendar {
+  width: 100%;
+  border: none;
+  font-family: inherit;
+}
+
+.react-calendar {
+  width: 100%;
+}
+
+.react-calendar__tile {
+  padding: 1em 0.5em;
+  position: relative;
+}
+
+.react-calendar__tile--active {
+  background: #667eea !important;
+  color: white !important;
+}
+
+.react-calendar__tile.overdue-day {
+  background-color: #fff5f5;
+}
+
+.calendar-markers {
+  display: flex;
+  gap: 0.25rem;
+  justify-content: center;
+  margin-top: 0.25rem;
+}
+
+.marker {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: white;
+}
+
+.marker.pending {
+  background-color: #f39c12;
+}
+
+.marker.completed {
+  background-color: #27ae60;
+}
+
+.marker.overdue {
+  background-color: #e74c3c;
+}
+
+.calendar-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.selected-date-info {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+}
+
+.selected-date-info h3 {
+  margin: 0 0 1rem 0;
+  color: #2c3e50;
+  font-size: 1.25rem;
+}
+
+.no-events {
+  color: #7f8c8d;
+  font-style: italic;
+}
+
+.events-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.event-card {
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  padding: 1rem;
+  transition: all 0.2s;
+}
+
+.event-card:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.event-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.event-subject {
+  font-weight: 600;
+  color: #2c3e50;
+  font-size: 1rem;
+}
+
+.status-badge {
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.status-new {
+  background-color: #e3f2fd;
+  color: #1976d2;
+}
+
+.status-in_progress {
+  background-color: #fff3e0;
+  color: #f57c00;
+}
+
+.status-repaired {
+  background-color: #e8f5e9;
+  color: #388e3c;
+}
+
+.status-scrap {
+  background-color: #ffebee;
+  color: #d32f2f;
+}
+
+.event-details {
+  font-size: 0.875rem;
+  color: #555;
+}
+
+.event-details p {
+  margin: 0.5rem 0;
+}
+
+.calendar-legend {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+}
+
+.calendar-legend h4 {
+  margin: 0 0 1rem 0;
+  color: #2c3e50;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.legend-item .marker {
+  width: 16px;
+  height: 16px;
+  font-size: 0;
+}
+
+.legend-item span {
+  color: #555;
+  font-size: 0.9rem;
+}
+
+.error-banner {
+  background-color: #fee;
+  color: #c33;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 6px;
+  border: 1px solid #fcc;
+}
+
+.loading {
+  text-align: center;
+  padding: 4rem;
+  font-size: 1.2rem;
+  color: #7f8c8d;
+}
+
+@media (max-width: 1024px) {
+  .calendar-container {
+    grid-template-columns: 1fr;
+  }
+}
+
