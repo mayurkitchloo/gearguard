@@ -33,12 +33,14 @@ git push -u origin main
 ## 📋 What Will Be Committed
 
 ✅ **Will be committed:**
+
 - All source code (backend & frontend)
 - Configuration files (package.json, etc.)
 - Documentation (README.md, etc.)
 - `.env.example` files (safe template)
 
 ❌ **Will NOT be committed:**
+
 - `.env` files (contains passwords/secrets)
 - `node_modules/` folders
 - Build folders
@@ -48,6 +50,7 @@ git push -u origin main
 ## 🔒 Security Reminder
 
 **NEVER commit:**
+
 - `.env` files (already in .gitignore)
 - Database passwords
 - JWT secrets
@@ -64,11 +67,13 @@ git status
 ```
 
 You should NOT see:
+
 - Any `.env` files
 - `node_modules/` folders
 - `backend/.env` or `frontend/.env`
 
 You SHOULD see:
+
 - Source code files
 - `package.json` files
 - Documentation files
@@ -106,4 +111,3 @@ git push --force
 ## ✅ You're Ready!
 
 Your repository is safe to initialize. The `.gitignore` will protect all sensitive files automatically.
-
